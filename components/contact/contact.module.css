@@ -1,0 +1,35 @@
+.pageHeader { position: relative; overflow: hidden; padding-block: clamp(var(--space-8), 5vw, var(--space-16)); border-bottom: 1px solid var(--color-border); background: radial-gradient(circle at 84% 30%, rgb(98 187 166 / .16), transparent 19rem), linear-gradient(135deg, var(--color-brand-forest-soft), var(--color-surface) 72%); }
+.pageHeader::after { position: absolute; right: -5rem; bottom: -8rem; width: 18rem; height: 18rem; border: 1px solid rgb(20 58 50 / .1); border-radius: 50%; content: ""; }
+.headingBlock { position: relative; z-index: 1; margin-top: var(--space-8); }
+.eyebrow { color: var(--color-brand-gold-strong); font-size: var(--font-size-xs); font-weight: 800; letter-spacing: .16em; }
+.headingBlock h1 { margin-top: var(--space-2); color: var(--color-brand-forest); font-size: var(--font-size-3xl); }
+.content { padding-block: clamp(var(--space-12), 8vw, var(--space-24)); }
+.split { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: clamp(var(--space-8), 6vw, var(--space-16)); }
+.infoList { display: grid; gap: var(--space-5); }
+.infoCard { display: grid; grid-template-columns: 4.25rem 1fr; align-items: center; gap: var(--space-4); padding-block: clamp(var(--space-6), 3vw, var(--space-8)); padding-right: var(--space-5); padding-left: 0; border: 1px solid var(--color-border); border-left: 4px solid var(--color-brand-forest); border-radius: var(--radius-lg); background: white; box-shadow: var(--shadow-sm); }
+.infoCardGold { border-left-color: var(--color-brand-gold); }
+.icon { display: grid; width: 3rem; height: 3rem; place-items: center; justify-self: center; border-radius: 50%; background: var(--color-brand-forest-soft); color: var(--color-brand-forest); }
+.icon svg { width: 1.45rem; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
+.infoCard h2 { color: var(--color-brand-forest); font-size: var(--font-size-xl); }
+.infoCard p { margin-top: var(--space-2); color: var(--color-text); }
+.infoCard p + p { color: var(--color-text-muted); font-size: var(--font-size-sm); }
+.parkingNotice { width: fit-content; max-width: calc(100% - var(--space-5)); margin-right: var(--space-5); margin-bottom: var(--space-2); padding: .65rem var(--space-4); border: 1px dashed var(--color-brand-gold-strong); border-radius: var(--radius-sm); background: #fff9e8; color: #765b0b !important; font-weight: 700; }
+.mapFrame { overflow: hidden; border: 1px solid var(--color-border); border-radius: var(--radius-xl); background: white; box-shadow: var(--shadow-md); }
+.mapEmbed { display: block; width: 100%; height: 400px; border: 0; }
+.mapFooter { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: var(--space-3) var(--space-4); border-top: 1px solid var(--color-border); background: var(--color-surface-subtle); color: var(--color-text-muted); font-size: var(--font-size-sm); font-weight: 700; }
+.mapFooter a { color: var(--color-brand-forest); text-decoration: none; }
+.channelList { display: grid; gap: var(--space-4); }
+.channelCard { display: grid; grid-template-columns: 3rem 1fr auto; align-items: center; gap: var(--space-4); padding: var(--space-4); border: 1px solid var(--color-border); border-radius: var(--radius-md); background: white; color: var(--color-brand-forest); text-decoration: none; box-shadow: var(--shadow-sm); transition: transform 180ms ease, box-shadow 180ms ease; }
+.channelCard:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.channelCard img { width: 3rem; height: 3rem; border-radius: var(--radius-sm); object-fit: cover; }
+.channelCard strong { font-size: var(--font-size-lg); }
+.channelCard > span:last-child { font-size: var(--font-size-xl); }
+.phoneIcon { border-radius: var(--radius-sm); }
+.noticeList { display: grid; gap: var(--space-3); margin: var(--space-8) 0 0; padding: 0; list-style: none; color: var(--color-text); font-weight: 700; }
+.channelList + ul.noticeList { margin-top: var(--space-8); }
+.noticeList li { position: relative; padding-left: var(--space-5); }
+.noticeList li::before { position: absolute; top: .2em; bottom: .2em; left: 0; width: 3px; border-radius: var(--radius-pill); background: var(--color-brand-gold); content: ""; }
+.bookImage { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius-xl); background: var(--color-surface-subtle); box-shadow: var(--shadow-md); }
+.bookImage img { object-fit: cover; }
+@media (max-width: 56rem) { .split { grid-template-columns: 1fr; } .mapEmbed { height: 340px; } }
+@media (max-width: 36rem) { .pageHeader { padding-block: var(--space-8); } .headingBlock { margin-top: var(--space-6); } .infoCard { grid-template-columns: 3.5rem 1fr; padding-block: var(--space-6); padding-left: 0; } .icon { width: 2.75rem; height: 2.75rem; } .parkingNotice { max-width: calc(100% - var(--space-3)); margin-right: var(--space-3); } .channelCard { grid-template-columns: 2.75rem 1fr auto; } .channelCard img { width: 2.75rem; height: 2.75rem; } .channelCard strong { font-size: var(--font-size-base); } }

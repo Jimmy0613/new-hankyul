@@ -1,0 +1,5 @@
+.breadcrumbs { color: var(--color-text-muted); font-size: var(--font-size-sm); }
+.breadcrumbs ol { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+.breadcrumbs li { display: inline-flex; align-items: center; gap: var(--space-2); }
+.breadcrumbs a { color: var(--color-brand-forest); text-underline-offset: .2em; }
+.separator { color: var(--color-border-strong); }

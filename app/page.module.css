@@ -1,0 +1,26 @@
+.page { background: var(--color-brand-forest); }
+.hero { position: relative; isolation: isolate; display: grid; min-height: calc(100svh - var(--header-height)); overflow: hidden; background: radial-gradient(circle at 50% 46%, rgb(89 139 126 / .38), transparent 34%), linear-gradient(180deg, #1d4540 0%, #102f2a 58%, #0a211d 100%); color: white; }
+.architecture, .overlay { position: absolute; z-index: -2; inset: 0; }
+.architecture { opacity: .6; background: linear-gradient(90deg, transparent 0 7%, rgb(255 255 255 / .05) 7% 7.2%, transparent 7.2% 27%, rgb(255 255 255 / .05) 27% 27.2%, transparent 27.2% 50%, rgb(255 255 255 / .05) 50% 50.2%, transparent 50.2% 74%, rgb(255 255 255 / .05) 74% 74.2%, transparent 74.2% 93%, rgb(255 255 255 / .05) 93% 93.2%, transparent 93.2%), linear-gradient(180deg, transparent 0 67%, rgb(2 14 12 / .54) 67% 100%); }
+.architecture::before, .architecture::after { position: absolute; bottom: 0; width: 42%; height: 28%; background: linear-gradient(90deg, rgb(8 30 26 / .9) 0 8%, transparent 8% 12%, rgb(8 30 26 / .9) 12% 22%, transparent 22% 28%, rgb(8 30 26 / .9) 28% 48%, transparent 48% 54%, rgb(8 30 26 / .9) 54% 68%, transparent 68% 74%, rgb(8 30 26 / .9) 74% 100%); clip-path: polygon(0 34%, 9% 34%, 9% 12%, 18% 12%, 18% 48%, 30% 48%, 30% 21%, 41% 21%, 41% 52%, 53% 52%, 53% 0, 66% 0, 66% 39%, 79% 39%, 79% 18%, 90% 18%, 90% 46%, 100% 46%, 100% 100%, 0 100%); content: ""; }
+.architecture::before { left: 0; }
+.architecture::after { right: 0; transform: scaleX(-1); }
+.beamOne, .beamTwo, .horizon { position: absolute; display: block; background: rgb(3 18 15 / .5); }
+.beamOne { top: -22%; left: 18%; width: 5.5rem; height: 145%; transform: rotate(-27deg); }
+.beamTwo { top: -15%; right: 18%; width: 4rem; height: 135%; transform: rotate(31deg); }
+.horizon { right: 0; bottom: 28%; left: 0; height: 1px; background: rgb(140 202 186 / .22); }
+.overlay { z-index: -1; background: linear-gradient(180deg, rgb(3 21 18 / .18), rgb(3 21 18 / .42)), radial-gradient(ellipse at center, transparent 20%, rgb(2 15 13 / .42) 86%); }
+.content { display: grid; min-height: inherit; align-content: center; gap: clamp(var(--space-10), 6vh, var(--space-16)); padding-block: clamp(var(--space-12), 8vh, var(--space-20)); }
+.statement { text-align: center; }
+.statement h1 { color: white; font-size: clamp(2rem, 4.25vw, 4rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.18; text-shadow: 0 .15em 1em rgb(0 0 0 / .26); }
+.statement h1 span { color: var(--color-brand-gold); }
+.philosophy { display: grid; gap: .15rem; margin-top: clamp(var(--space-5), 3vh, var(--space-8)); color: rgb(255 255 255 / .78); font-size: clamp(.96rem, 1.35vw, 1.18rem); line-height: 1.65; }
+.quickNav ul { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-3); margin: 0 auto; padding: 0; list-style: none; }
+.quickNav a { position: relative; display: grid; min-height: 8.6rem; place-items: center; align-content: center; gap: var(--space-2); border: 1px solid rgb(255 255 255 / .24); background: rgb(5 30 25 / .28); color: white; font-family: var(--font-paperlogy), "Pretendard", system-ui, sans-serif; font-size: var(--font-size-lg); font-weight: 600; text-decoration: none; backdrop-filter: blur(6px); transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease; }
+.quickNav a::after { position: absolute; right: var(--space-3); bottom: var(--space-3); color: var(--color-brand-mint); content: "↗"; font-size: var(--font-size-sm); opacity: 0; transform: translate(-.25rem, .25rem); transition: opacity 180ms ease, transform 180ms ease; }
+.quickNav a:hover { border-color: var(--color-brand-mint); background: rgb(20 58 50 / .72); transform: translateY(-.2rem); }
+.quickNav a:hover::after { opacity: 1; transform: translate(0, 0); }
+.quickNav svg { width: 2rem; height: 2rem; fill: none; stroke: var(--color-brand-mint); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
+.quickNav small { color: rgb(255 255 255 / .46); font-family: var(--font-body); font-size: var(--font-size-xs); font-weight: 500; }
+@media (max-width: 58rem) { .content { align-content: start; } .philosophy { max-width: 45rem; margin-inline: auto; } .quickNav ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 38rem) { .hero { min-height: auto; } .content { padding-block: var(--space-12); } .statement h1 { font-size: clamp(1.85rem, 9.2vw, 2.75rem); } .philosophy { gap: var(--space-2); font-size: var(--font-size-sm); } .quickNav ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .quickNav li:last-child { grid-column: 1 / -1; } .quickNav a { min-height: 7.25rem; } .beamOne { left: 2%; } .beamTwo { right: 0; } }
