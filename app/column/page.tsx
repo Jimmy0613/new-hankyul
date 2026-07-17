@@ -5,15 +5,17 @@ import { AboutPageHeader } from "@/components/about/about-page-header";
 import { Container } from "@/components/ui/container";
 import { routes } from "@/data/routes";
 import { extractColumnText, safeBadgeColor } from "@/lib/content/sanitize-column-html";
+import { createPageMetadata } from "@/lib/seo/metadata";
 import { getPublishedColumns, normalizeCategory } from "@/lib/supabase/columns";
 
 import styles from "@/components/column/column.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "한결칼럼 | 인천 변호사 법률칼럼",
   description: "공동법률사무소 한결의 한결칼럼입니다. 인천 변호사, 학교폭력, 의료소송, 민사, 형사 등 실제 사건 대응에 도움이 되는 법률 정보를 제공합니다.",
-  alternates: { canonical: "/column" },
-};
+  path: "/column",
+  absoluteTitle: true,
+});
 export const revalidate = 300;
 
 function formatDate(value: string | null | undefined) {

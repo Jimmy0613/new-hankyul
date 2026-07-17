@@ -3,8 +3,13 @@ import type { Metadata } from "next";
 import { ContactMap } from "@/components/contact/contact-map";
 import { CarIcon, ContactPageHeader, contactStyles as styles, PinIcon } from "@/components/contact/contact-page";
 import { Container } from "@/components/ui/container";
+import { createPageMetadata } from "@/lib/seo/metadata";
 
-export const metadata: Metadata = { title: "오시는 길" };
+export const metadata: Metadata = createPageMetadata({
+  title: "오시는 길",
+  description: "인천 미추홀구 학익소로에 위치한 공동법률사무소 한결의 주소와 교통 안내입니다.",
+  path: "/contact/directions",
+});
 
 export default function Page() {
   return <main id="main-content"><ContactPageHeader routeKey="contactDirections" /><section className={styles.content}><Container className={styles.split}>

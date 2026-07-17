@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import { PracticeOverview } from "@/components/service/service-page";
-export const metadata: Metadata = { title: "가사" };
+import { createPageMetadata } from "@/lib/seo/metadata";
+export const metadata: Metadata = createPageMetadata({
+  title: "가사",
+  description: "이혼, 재산분할, 양육권, 상속 등 가사분쟁 전반에 체계적으로 대응합니다.",
+  path: "/service/family",
+});
 export default function Page() { return <PracticeOverview routeKey="serviceFamily" image="/images/services/family.png" imageAlt="가사 업무" statements={[
   { title: "관계와 감정까지 고려하여 신중한 대응이 필요합니다.", body: "이혼과 상속 등 가족 간에 발생하는 분쟁은 관계와 감정이 얽혀 있는 만큼 단순한 법률적 다툼을 넘어 당사자에게 큰 상처와 부담을 남기는 복잡하고 민감한 문제입니다." },
   { title: "전략으로 결과를 설계합니다.", body: "감정이 앞설 수밖에 없는 상황일수록, 냉정하고 전략적인 접근이 필요합니다. 한결은 법률적 판단과 현실적 해결 가능성을 균형 있게 고려하여 맞춤형 해결책을 제시합니다." },

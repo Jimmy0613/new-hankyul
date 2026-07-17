@@ -5,8 +5,9 @@ import { SplitLayout } from "@/components/about/split-layout";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { routes } from "@/data/routes";
+import { createPageMetadata } from "@/lib/seo/metadata";
 
-export const metadata: Metadata = { title: "한결의 차별화" };
+export const metadata: Metadata = createPageMetadata({ title: "한결의 차별화", path: "/about/special" });
 
 const features = [
   ["365일 24시간, 대표변호사 직접 상담", "미리 예약하면 평일 저녁, 주말, 공휴일 대표변호사 직접 상담"],
