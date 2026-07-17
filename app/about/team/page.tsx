@@ -8,8 +8,9 @@ import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { members } from "@/data/members";
 import { routes } from "@/data/routes";
+import { createPageMetadata } from "@/lib/seo/metadata";
 
-export const metadata: Metadata = { title: "구성원 소개" };
+export const metadata: Metadata = createPageMetadata({ title: "구성원 소개", path: "/about/team" });
 
 export default function Page() {
   const route = routes.aboutTeam;

@@ -4,8 +4,13 @@ import Image from "next/image";
 import { ContactPageHeader, contactStyles as styles, PhoneIcon } from "@/components/contact/contact-page";
 import { Container } from "@/components/ui/container";
 import { site } from "@/data/site";
+import { createPageMetadata } from "@/lib/seo/metadata";
 
-export const metadata: Metadata = { title: "상담예약" };
+export const metadata: Metadata = createPageMetadata({
+  title: "상담예약",
+  description: "공동법률사무소 한결의 전화, 네이버 톡톡, 카카오톡 상담 안내입니다.",
+  path: "/contact/book",
+});
 
 export default function Page() {
   return <main id="main-content"><ContactPageHeader routeKey="contactBook" /><section className={styles.content}><Container className={styles.split}>

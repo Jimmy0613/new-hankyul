@@ -5,10 +5,15 @@ import { AboutPageHeader } from "@/components/about/about-page-header";
 import { Container } from "@/components/ui/container";
 import { routes } from "@/data/routes";
 import { getBlogPosts } from "@/lib/naver/rss";
+import { createPageMetadata } from "@/lib/seo/metadata";
 
 import styles from "@/components/case/case.module.css";
 
-export const metadata: Metadata = { title: "업무사례" };
+export const metadata: Metadata = createPageMetadata({
+  title: "업무사례",
+  description: "공동법률사무소 한결의 주요 업무사례와 사건 대응 소식을 확인할 수 있습니다.",
+  path: "/case",
+});
 export const revalidate = 300;
 
 const dateFormatter = new Intl.DateTimeFormat("ko-KR", { year: "numeric", month: "2-digit", day: "2-digit" });

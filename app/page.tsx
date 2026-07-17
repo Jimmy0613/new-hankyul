@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { Container } from "@/components/ui/container";
+import { createPageMetadata } from "@/lib/seo/metadata";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "공동법률사무소 한결 | 인천 변호사, 학교폭력·의료소송",
-  description:
-    "공동법률사무소 한결은 인천에서 학교폭력, 의료소송, 민사, 형사 사건의 법률 상담을 제공합니다.",
-};
+  description: "공동법률사무소 한결은 인천에서 학교폭력, 의료소송, 민사, 형사 사건의 법률 상담을 제공합니다.",
+  path: "/",
+  absoluteTitle: true,
+});
 
 type QuickLink = Readonly<{
   label: string;

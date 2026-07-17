@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import { PracticeOverview } from "@/components/service/service-page";
-export const metadata: Metadata = { title: "형사" };
+import { createPageMetadata } from "@/lib/seo/metadata";
+export const metadata: Metadata = createPageMetadata({
+  title: "형사",
+  description: "경찰 조사부터 검찰 수사와 재판까지 형사 사건 전 과정을 일관되게 대응합니다.",
+  path: "/service/criminal",
+});
 export default function Page() { return <PracticeOverview routeKey="serviceCriminal" image="/images/services/criminal.png" imageAlt="형사 업무" imageFirst statements={[
   { title: "형사 사건은 초기 대응이 결과를 좌우합니다.", body: "한결은 사건 접수 단계부터 신속하고 체계적으로 대응합니다. 사건 초기 변론 전략 수립부터 경찰 조사, 검찰 수사, 법원 단계에 이르기까지 전 과정을 일관되게 관리합니다." },
   { title: "한결의 강점은 사건의 본질을 정확히 파악하는 분석력입니다.", body: "사건의 본질이 사실관계 다툼에 있는지, 법리다툼에 있는지 여부에 따라 변론 전략은 크게 달라집니다. 한결은 다양한 시각으로 사건의 쟁점을 면밀히 검토하고, 사소한 부분도 놓치지 않도록 치밀하게 대응합니다." },

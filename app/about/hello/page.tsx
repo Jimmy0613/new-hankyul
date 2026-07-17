@@ -5,8 +5,9 @@ import { SplitLayout } from "@/components/about/split-layout";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { routes } from "@/data/routes";
+import { createPageMetadata } from "@/lib/seo/metadata";
 
-export const metadata: Metadata = { title: "인사말" };
+export const metadata: Metadata = createPageMetadata({ title: "인사말", path: "/about/hello" });
 
 export default function Page() {
   const route = routes.aboutHello;

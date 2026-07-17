@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import { MedicalSwitchLink, ServiceIntro, ServicePageHeader, ServiceSection } from "@/components/service/service-page";
+import { createPageMetadata } from "@/lib/seo/metadata";
 
-export const metadata: Metadata = { title: "의료진을 위한" };
+export const metadata: Metadata = createPageMetadata({
+  title: "의료진을 위한 의료분쟁 대응",
+  description: "간호사 출신 변호사가 진료기록을 직접 분석하여 의료진의 형사·민사·행정 사건에 대응합니다.",
+  path: "/service/medical/doctor",
+});
 
 export default function Page() {
   return <><ServicePageHeader routeKey="serviceDoctor" /><main><ServiceIntro><h2>의료소송의 핵심은 진료기록부입니다.</h2><p>한결은 비법률가에게 진료기록부를 맡기지 않고, <strong>간호사 출신 변호사</strong>가 직접 분석합니다.</p></ServiceIntro>

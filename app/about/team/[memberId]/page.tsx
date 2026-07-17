@@ -8,6 +8,7 @@ import { SplitLayout } from "@/components/about/split-layout";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { getMember, members } from "@/data/members";
+import { createPageMetadata } from "@/lib/seo/metadata";
 
 type MemberPageProps = Readonly<{ params: Promise<{ memberId: string }> }>;
 
@@ -17,7 +18,11 @@ export async function generateMetadata({ params }: MemberPageProps): Promise<Met
   const { memberId } = await params;
   const member = getMember(memberId);
   if (!member) return {};
-  return { title: `${member.name} ${member.role}` };
+  return createPageMetadata({
+    title: `${member.name} ${member.role}`,
+    description: member.description[0],
+    path: `/about/team/${member.id}`,
+  });
 }
 
 function CredentialList({ items, cases = false }: { items: readonly string[]; cases?: boolean }) {
