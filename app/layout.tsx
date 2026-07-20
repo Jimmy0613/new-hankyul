@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { site } from "@/data/site";
+import { isIndexingEnabled } from "@/lib/env";
 import { DEFAULT_DESCRIPTION, SITE_NAME } from "@/lib/seo/metadata";
 
 import "@/styles/reset.css";
@@ -13,7 +14,7 @@ import "@/styles/typography.css";
 import "@/styles/globals.css";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://law-hankyul.com";
-const indexingEnabled = process.env.SITE_INDEXING_ENABLED === "true";
+const indexingEnabled = isIndexingEnabled();
 const faviconUrl = new URL("/favicon.ico", siteUrl).toString();
 
 const paperlogy = localFont({

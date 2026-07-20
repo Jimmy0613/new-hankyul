@@ -1,15 +1,9 @@
 .page { background: var(--color-brand-forest); }
-.hero { position: relative; isolation: isolate; display: grid; min-height: calc(100svh - var(--header-height)); overflow: hidden; background: radial-gradient(circle at 50% 46%, rgb(89 139 126 / .38), transparent 34%), linear-gradient(180deg, #1d4540 0%, #102f2a 58%, #0a211d 100%); color: white; }
+.hero { position: relative; isolation: isolate; display: grid; min-height: calc(100svh - var(--header-height)); overflow: hidden; background: #0a211d; color: white; }
 .architecture, .overlay { position: absolute; z-index: -2; inset: 0; }
-.architecture { opacity: .6; background: linear-gradient(90deg, transparent 0 7%, rgb(255 255 255 / .05) 7% 7.2%, transparent 7.2% 27%, rgb(255 255 255 / .05) 27% 27.2%, transparent 27.2% 50%, rgb(255 255 255 / .05) 50% 50.2%, transparent 50.2% 74%, rgb(255 255 255 / .05) 74% 74.2%, transparent 74.2% 93%, rgb(255 255 255 / .05) 93% 93.2%, transparent 93.2%), linear-gradient(180deg, transparent 0 67%, rgb(2 14 12 / .54) 67% 100%); }
-.architecture::before, .architecture::after { position: absolute; bottom: 0; width: 42%; height: 28%; background: linear-gradient(90deg, rgb(8 30 26 / .9) 0 8%, transparent 8% 12%, rgb(8 30 26 / .9) 12% 22%, transparent 22% 28%, rgb(8 30 26 / .9) 28% 48%, transparent 48% 54%, rgb(8 30 26 / .9) 54% 68%, transparent 68% 74%, rgb(8 30 26 / .9) 74% 100%); clip-path: polygon(0 34%, 9% 34%, 9% 12%, 18% 12%, 18% 48%, 30% 48%, 30% 21%, 41% 21%, 41% 52%, 53% 52%, 53% 0, 66% 0, 66% 39%, 79% 39%, 79% 18%, 90% 18%, 90% 46%, 100% 46%, 100% 100%, 0 100%); content: ""; }
-.architecture::before { left: 0; }
-.architecture::after { right: 0; transform: scaleX(-1); }
-.beamOne, .beamTwo, .horizon { position: absolute; display: block; background: rgb(3 18 15 / .5); }
-.beamOne { top: -22%; left: 18%; width: 5.5rem; height: 145%; transform: rotate(-27deg); }
-.beamTwo { top: -15%; right: 18%; width: 4rem; height: 135%; transform: rotate(31deg); }
-.horizon { right: 0; bottom: 28%; left: 0; height: 1px; background: rgb(140 202 186 / .22); }
-.overlay { z-index: -1; background: linear-gradient(180deg, rgb(3 21 18 / .18), rgb(3 21 18 / .42)), radial-gradient(ellipse at center, transparent 20%, rgb(2 15 13 / .42) 86%); }
+.architecture { background: url("/images/office/office_wide_3.jpg") center 54% / cover no-repeat; filter: saturate(.7) contrast(1.08) brightness(.78); transform: scale(1.015); }
+.architecture::before, .architecture::after, .beamOne, .beamTwo, .horizon { display: none; }
+.overlay { z-index: -1; background: linear-gradient(180deg, rgb(2 13 12 / .74) 0%, rgb(3 20 17 / .36) 48%, rgb(2 12 11 / .8) 100%), radial-gradient(ellipse at 50% 44%, rgb(12 43 37 / .08) 8%, rgb(1 10 9 / .48) 92%); }
 .content { display: grid; min-height: inherit; align-content: center; gap: clamp(var(--space-10), 6vh, var(--space-16)); padding-block: clamp(var(--space-12), 8vh, var(--space-20)); }
 .statement { text-align: center; }
 .statement h1 { color: white; font-size: clamp(2rem, 4.25vw, 4rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.18; text-shadow: 0 .15em 1em rgb(0 0 0 / .26); }

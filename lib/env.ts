@@ -23,6 +23,10 @@ export function getSiteUrl() {
   return parseUrl(value, "NEXT_PUBLIC_SITE_URL");
 }
 
+export function isIndexingEnabled() {
+  return process.env.SITE_INDEXING_ENABLED !== "false";
+}
+
 export function getSupabaseEnv() {
   const url = requireServerValue("SUPABASE_URL");
   const anonKey = requireServerValue("SUPABASE_ANON_KEY");

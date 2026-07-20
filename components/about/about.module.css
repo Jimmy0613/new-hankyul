@@ -1,5 +1,4 @@
 .pageHeader { position: relative; overflow: hidden; padding-block: clamp(var(--space-8), 5vw, var(--space-16)); border-bottom: 1px solid var(--color-border); background: radial-gradient(circle at 84% 30%, rgb(98 187 166 / .16), transparent 19rem), linear-gradient(135deg, var(--color-brand-forest-soft), var(--color-surface) 72%); }
-.pageHeader::after { position: absolute; right: -5rem; bottom: -8rem; width: 18rem; height: 18rem; border: 1px solid rgb(20 58 50 / .1); border-radius: 50%; content: ""; }
 .headingBlock { position: relative; z-index: 1; max-width: 48rem; margin-top: var(--space-8); }
 .eyebrow { color: var(--color-brand-gold-strong); font-size: var(--font-size-xs); font-weight: 800; letter-spacing: .16em; }
 .headingBlock h1 { margin-top: var(--space-2); color: var(--color-brand-forest); font-size: var(--font-size-3xl); }
