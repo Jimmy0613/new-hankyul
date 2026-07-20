@@ -4,10 +4,18 @@
   "main": "custom-worker.ts",
   "compatibility_date": "2026-07-17",
   "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": true,
   "vars": {
     "NEXT_PUBLIC_SITE_URL": "https://law-hankyul.com",
     "SITE_INDEXING_ENABLED": "true"
   },
+  "routes": [
+    {
+      "pattern": "law-hankyul.com",
+      "custom_domain": true
+    }
+  ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS",
