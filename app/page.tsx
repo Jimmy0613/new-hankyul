@@ -8,7 +8,7 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = createPageMetadata({
   title: "공동법률사무소 한결 | 인천 변호사, 학교폭력·의료소송",
-  description: "공동법률사무소 한결은 인천에서 학교폭력, 의료소송, 민사, 형사 사건의 법률 상담을 제공합니다.",
+  description: "공동법률사무소 한결은 교육청 출신, 현 학교폭력대책심의위원 변호사와 간호사 출신, 대학병원 법무팀 출신 의료전문 변호사가 학교폭력·의료소송·형사·손해배상 사건을 담당합니다.",
   path: "/",
   absoluteTitle: true,
 });
