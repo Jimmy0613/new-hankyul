@@ -16,6 +16,11 @@
 .dropdown > ul a { display: block; padding: .55rem .75rem; border-radius: var(--radius-sm); color: var(--color-brand-forest); font-weight: 500; text-decoration: none; white-space: nowrap; }
 .dropdown > ul a:hover { background: var(--color-brand-forest-soft); }
 .actions { display: flex; align-items: center; gap: var(--space-3); }
+.socialLinks { display: flex; align-items: center; gap: .15rem; }
+.socialLinks a, .mobileSocial a { display: inline-flex; width: 2.75rem; height: 2.75rem; align-items: center; justify-content: center; border-radius: var(--radius-sm); }
+.socialLinks a:hover, .mobileSocial a:hover { background: rgb(255 255 255 / .1); }
+.socialLinks img, .mobileSocial img { object-fit: contain; }
+.mobileSocial { display: none; }
 .blogLink { color: white; font-size: var(--font-size-sm); font-weight: 600; text-underline-offset: .25em; }
 .bookingLink { padding: .55rem .9rem; border-radius: var(--radius-pill); background: var(--color-brand-gold); color: var(--color-brand-forest); font-weight: 700; text-decoration: none; white-space: nowrap; }
 .mobileNav { display: none; margin-left: auto; }
@@ -39,14 +44,20 @@
 .desktopTopButton { position: fixed; z-index: 60; right: max(1.5rem, env(safe-area-inset-right)); bottom: max(1.5rem, env(safe-area-inset-bottom)); display: grid; width: 3rem; height: 3rem; place-items: center; border: 0; border-radius: var(--radius-sm); background: var(--color-brand-gold); color: var(--color-brand-forest-deep); box-shadow: 0 10px 28px rgb(0 0 0 / .22); font-size: 1.45rem; font-weight: 700; cursor: pointer; }
 .desktopTopButton:hover { transform: translateY(-2px); }
 .desktopTopButton[hidden] { display: none; }
-@media (max-width: 68rem) {
+@media (max-width: 76rem) {
   .desktopNav, .actions { display: none; }
   .desktopTopButton { display: none; }
   .mobileNav { display: block; }
+  .mobileSocial { display: flex; align-items: center; margin-left: auto; }
+  .mobileSocial + .mobileNav { margin-left: 0; }
   .mobileQuickActions { position: fixed; z-index: 60; right: max(.75rem, env(safe-area-inset-right)); bottom: max(.75rem, env(safe-area-inset-bottom)); display: grid; width: 6.75rem; gap: .45rem; font-family: var(--font-paperlogy), "Pretendard", system-ui, sans-serif; }
   .mobileQuickActions a, .mobileTopButton { display: grid; min-height: 2.75rem; place-items: center; border: 1px solid var(--color-brand-gold); border-radius: var(--radius-sm); box-shadow: 0 10px 28px rgb(0 0 0 / .2); font-size: var(--font-size-sm); font-weight: 600; text-align: center; text-decoration: none; }
   .mobileQuickActions a:first-child { background: var(--color-brand-gold); color: var(--color-brand-forest-deep); }
   .mobileQuickActions a:nth-child(2) { background: var(--color-brand-forest-deep); color: white; }
   .mobileTopButton { width: 2.75rem; min-height: 2.75rem; margin-left: auto; background: var(--color-brand-gold); color: var(--color-brand-forest-deep); cursor: pointer; }
   .mobileTopButton[hidden] { display: none; }
+}
+@media (max-width: 38rem) {
+  .inner { gap: .25rem; }
+  .logo { width: 8.5rem; }
 }

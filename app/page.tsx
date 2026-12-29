@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { Container } from "@/components/ui/container";
+import { YoutubeSection } from "@/components/home/youtube-section";
 import { createPageMetadata } from "@/lib/seo/metadata";
 
 import styles from "./page.module.css";
@@ -83,6 +84,7 @@ export default function HomePage() {
           </nav>
         </Container>
       </section>
+      <YoutubeSection />
     </main>
   );
 }

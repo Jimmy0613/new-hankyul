@@ -37,6 +37,8 @@ Thumbs.db
 
 # project documentation
 *.md
+!YOUTUBE-INTEGRATION.md
+!public/brand/social/SOURCES.md
 
 # TypeScript
 *.tsbuildinfo

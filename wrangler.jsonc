@@ -23,6 +23,21 @@
       "/naverd12b95fa8dba2b78acd7705d489ecf38.html"
     ]
   },
+  "env": {
+    "test": {
+      "name": "new-hankyul-test",
+      "routes": [],
+      "workers_dev": true,
+      "vars": {
+        "NEXT_PUBLIC_SITE_URL": "https://new-hankyul-test.mjlee95613.workers.dev",
+        "SITE_INDEXING_ENABLED": "false",
+        "YOUTUBE_ENABLED": "true"
+      },
+      "kv_namespaces": [
+        { "binding": "YOUTUBE_CACHE", "id": "6c60f697f1be453cbe8341da8fd38efb" }
+      ]
+    }
+  },
   "observability": {
     "enabled": true
   }

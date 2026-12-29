@@ -7,6 +7,7 @@ import { Container } from "@/components/ui/container";
 import { MobileNavigation } from "./mobile-navigation";
 import { DesktopNavigation } from "./desktop-navigation";
 import { BackToTopButton } from "./back-to-top-button";
+import { SocialLinks } from "./social-links";
 import styles from "./header.module.css";
 
 export function Header() {
@@ -20,10 +21,12 @@ export function Header() {
         <DesktopNavigation />
 
         <div className={styles.actions}>
+          <SocialLinks />
           <a href={site.links.blog} target="_blank" rel="noreferrer" className={styles.blogLink}>한결블로그<span className="srOnly">(새 창)</span></a>
           <Link href="/contact/book" className={styles.bookingLink}>상담예약</Link>
         </div>
 
+        <SocialLinks mobile />
         <MobileNavigation />
       </Container>
 
