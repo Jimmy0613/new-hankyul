@@ -54,7 +54,7 @@ export async function fetchYoutubeFeed(channelId: string, fetcher: typeof fetch 
   let reader: ReadableStreamDefaultReader<Uint8Array> | undefined;
   try {
     const response = await fetcher(`https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`, {
-      signal: controller.signal, redirect: "error", headers: { Accept: "application/atom+xml, application/xml" },
+      signal: controller.signal, redirect: "manual", headers: { Accept: "application/atom+xml, application/xml" },
     });
     if (!response.ok || !response.body) throw new Error("Feed unavailable");
     reader = response.body.getReader();

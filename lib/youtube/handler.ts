@@ -27,7 +27,7 @@ export async function handleYoutubeRequest(request: Request, environment: unknow
 
   let fallback = emptyVideoList;
   try {
-    const cache = await cacheStorage.open("hankyul-youtube-v1");
+    const cache = await cacheStorage.open("hankyul-youtube-v2");
     // Ignore visitor query strings: a cache-busting query must not trigger KV/RSS.
     const key = new Request(`${new URL(request.url).origin}/api/youtube/cache/${social.youtubeChannelId}`);
     const cached = await cache.match(key);

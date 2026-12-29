@@ -44,6 +44,12 @@ test('accepts YouTube root channelId without UC and rejects foreign entry channe
   assert.throws(() => parseYoutubeFeed(xml.replace('<entry>', '<entry><yt:channelId>UCxxxxxxxxxxxxxxxxxxxxxx</yt:channelId>'), channel));
 });
 test('network response size and HTTP failures are bounded', async () => {
+  let mode;
+  await assert.rejects(fetchYoutubeFeed(channel, async (_, options) => {
+    mode = options.redirect;
+    return new Response(xml, { status: 302, headers: { Location: 'https://example.org/' } });
+  }));
+  assert.equal(mode, 'manual');
   await assert.rejects(fetchYoutubeFeed(channel, async () => new Response('x'.repeat(262145))));
   await assert.rejects(fetchYoutubeFeed(channel, async () => new Response('', { status: 503 })));
 });
