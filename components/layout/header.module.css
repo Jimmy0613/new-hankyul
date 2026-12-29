@@ -62,12 +62,6 @@
   .logo { width: 8.5rem; }
 }
 .actions { white-space: nowrap; }
-.channels { position: relative; height: 44px; margin-bottom: 3px; }
-.channels > div { position: absolute; right: 0; display: flex; gap: 10px; }
-.mobileQuickActions .channels a { display: grid; place-items: center; box-sizing: border-box; width: 44px; height: 44px; border: 1px solid #cba86a; border-radius: 50%; background: white; box-shadow: 0 2px 6px rgb(0 0 0 / .1); transition: transform .32s cubic-bezier(.2,.75,.25,1); }
+.channels { display: grid; justify-self: end; gap: .45rem; }
+.mobileQuickActions .channels a { box-sizing: border-box; width: 44px; height: 44px; border: 1px solid #cba86a; border-radius: 50%; background: white; box-shadow: 0 2px 6px rgb(0 0 0 / .1); }
 .channels img { object-fit: contain; }
-.channels[data-open="false"] a:first-child { transform: translateX(74px); }
-.channels[data-open="false"] a:nth-child(2) { transform: translateX(37px); }
-.channels[data-open="true"] a:nth-child(2) { transition-delay: .04s; }
-.channels button { position: absolute; inset: 0 0 0 auto; width: 78px; border: 0; background: transparent; cursor: pointer; }
-@media (prefers-reduced-motion: reduce) { .channels a { transition: none !important; } }
