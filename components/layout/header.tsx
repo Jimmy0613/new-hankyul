@@ -22,18 +22,16 @@ export function Header() {
 
         <div className={styles.actions}>
           <SocialLinks />
-          <a href={site.links.blog} target="_blank" rel="noreferrer" className={styles.blogLink}>한결블로그<span className="srOnly">(새 창)</span></a>
+          <a href={site.links.blog} target="_blank" rel="noreferrer" className={styles.blogLink}>블로그<span className="srOnly">(새 창)</span></a>
           <Link href="/contact/book" className={styles.bookingLink}>상담예약</Link>
         </div>
 
-        <SocialLinks mobile />
+
         <MobileNavigation />
       </Container>
 
       <nav className={styles.mobileQuickActions} aria-label="모바일 빠른 메뉴">
-        <a href={site.links.blog} target="_blank" rel="noreferrer">
-          한결블로그<span className="srOnly">(새 창)</span>
-        </a>
+        <SocialLinks mobile />
         <Link href="/contact/book">상담예약</Link>
         <BackToTopButton className={styles.mobileTopButton} />
       </nav>
@@ -42,3 +40,4 @@ export function Header() {
     </header>
   );
 }
+
